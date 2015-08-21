@@ -9,7 +9,7 @@ The `.XY` files are mesh files indicating the mesh. You can specify some points 
 
 You can firstly create a `.BW` file, see how the contents look like. That will help you create a mesh file.
 
-To get the `.BW` files, you will firstly need to get a `.rgb` file. A convenient way to have one is convert from other formats via [ImageMagicK](www.imagemagick.org). e.g.
+To get the `.BW` files, you will firstly need to get a `.rgb` file. A convenient way to have one is converting from other formats via [ImageMagicK](www.imagemagick.org). e.g.
 
 ``` sh
 convert -compress none a.png out.rgb
