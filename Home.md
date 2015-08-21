@@ -5,7 +5,7 @@ Welcome to the 2dMorphing wiki!
 2DMorphing requires two kinds of image files:
 
 1. BW image.
-2. Mesh file *a.k.a.* `.XY` files.  
+2. Mesh file, *a.k.a.* `.XY` file.  
 
 ### BW image
 
